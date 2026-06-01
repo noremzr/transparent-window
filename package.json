@@ -1,0 +1,15 @@
+{
+  "name": "transparent-window",
+  "version": "1.0.0",
+  "description": "Janela transparente para OBS - carrega URLs em janela redimensionavel",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . \"Transparent Window\" --platform=win32 --arch=x64 --out=dist --icon=icon.ico --overwrite --no-prune",
+    "build:portable": "electron-packager . \"Transparent Window\" --platform=win32 --arch=x64 --out=dist --icon=icon.ico --overwrite --no-prune --asar"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-packager": "^17.1.2"
+  }
+}
